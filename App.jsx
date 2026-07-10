@@ -1,0 +1,1 @@
+export default function App(){return <h1>Replace with full App.jsx from chat</h1>}
